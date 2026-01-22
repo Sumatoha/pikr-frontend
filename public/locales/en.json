@@ -1,0 +1,38 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close"
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Sign up",
+    "logout": "Sign out",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "review": {
+    "title": "How was your experience?",
+    "placeholder": "Tell us more about your experience...",
+    "namePlaceholder": "Your name (optional)",
+    "submit": "Submit Review",
+    "thankYou": "Thank you!",
+    "thankYouMessage": "Your feedback means the world to us!",
+    "askExternal": "Mind sharing on other platforms?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "businesses": "Businesses",
+    "reviews": "Reviews",
+    "settings": "Settings",
+    "addBusiness": "Add Business"
+  }
+}

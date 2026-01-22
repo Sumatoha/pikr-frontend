@@ -1,0 +1,38 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Что-то пошло не так",
+    "submit": "Отправить",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "close": "Закрыть"
+  },
+  "auth": {
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти",
+    "email": "Email",
+    "password": "Пароль",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?"
+  },
+  "review": {
+    "title": "Как вам у нас?",
+    "placeholder": "Расскажите подробнее о вашем опыте...",
+    "namePlaceholder": "Ваше имя (необязательно)",
+    "submit": "Оставить отзыв",
+    "thankYou": "Спасибо!",
+    "thankYouMessage": "Ваш отзыв очень важен для нас!",
+    "askExternal": "Поделитесь на других платформах?"
+  },
+  "dashboard": {
+    "welcome": "Добро пожаловать",
+    "businesses": "Бизнесы",
+    "reviews": "Отзывы",
+    "settings": "Настройки",
+    "addBusiness": "Добавить бизнес"
+  }
+}
